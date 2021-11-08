@@ -1,5 +1,7 @@
 ![Survival](https://github.com/Smitty0588/SmittyCraft/blob/main/SURVIVAL.png)
 
+# Overview
+
 The SmittyCraft Survival World is one of the three dimensions. In this realm there are a few basic things to understand:
 
 1. Land where you build you base can be protected to prevent it from being griefed (See Land Protection)
