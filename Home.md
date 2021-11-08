@@ -12,7 +12,7 @@
 
  - Use the sidebar to select a world and see the available commands/features in the dimension!
 
-## Server IP
+# Server IP
 
 smittycraft.apexmc.co
 
@@ -21,7 +21,7 @@ Bedrock Port: 19132
 
 ![ee](https://github.com/Smitty0588/SmittyCraft/blob/main/SPAWN%20copy.png)
 
-## **LATEST SERVER UPDATE VIDEOS**
+# **LATEST SERVER UPDATE VIDEOS**
 https://www.youtube.com/watch?v=hjo73JjSObg
 
 https://www.youtube.com/watch?v=sAS-a8qHJ3Y
