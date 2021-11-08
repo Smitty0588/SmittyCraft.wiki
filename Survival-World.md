@@ -5,3 +5,4 @@
 2. PVP can be manually turned on and off by each player (See PVP)
 3. There is an economy system and shop where items and enchantments can be sold and bought (See Economy)
 4. There are hundreds of custom enchantments for all tools and armor (See Custom Enchantments)
+5. Every player can upgrade their skills abilities to get abilities (See Player Skills)
