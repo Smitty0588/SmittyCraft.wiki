@@ -13,6 +13,22 @@ The SmittyCraft Survival World is one of the three dimensions. In this realm the
 7. There is an in game battlepass complete with challenges and rewards (See battle pass)
 8. There are many custom items that can be crafted (See custom items)
 
+# Homes & Warps
+SmittyCraft has many teleport commands to make travel easier. Players have the ability to warp to important places like the nether and end. PLayers can also create their own locations to warp to. These places are called homes. The following are all warps and commands players can use to create homes and warp to important areas:
+
+## Homes
+* **/sethome (name)** (Sets the players standing location as an area they can tp to)
+* **/home (name)** (Teleports player to home with name entered)
+* **/delhome (name)** (Deletes home so player will no longer be able to tp there)
+
+**EACH PLAYER CAN HAVE UP TO 5 DIFFERENT HOMES**
+
+## Warps
+* **/warp market** (Warps player to market)
+* **/warp nether** (Warps player to nether)
+* **/warp end** (Warps player to end)
+* **/warp plots** (Warps player to plots area)
+
 # Economy
 
 SmittyCraft has an implemented economy system where players can buy, sell, and trade items with the server and other players. Each player begins with $10, and money can be gained by:
