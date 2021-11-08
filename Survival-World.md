@@ -7,3 +7,15 @@
 4. There are hundreds of custom enchantments for all tools and armor (See Custom Enchantments)
 5. Every player can upgrade their skills abilities to get abilities (See Player Skills)
 6. There is an implemented clan system where each player can join/create their own clan with friends (See Clans)
+
+##Economy
+
+##Grief Prevention
+
+##PVP
+
+##Clans
+
+##Custom Enchantments
+
+##Player Skills
