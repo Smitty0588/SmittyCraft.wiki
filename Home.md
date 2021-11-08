@@ -4,6 +4,8 @@
 
  - SmittyCraft is a community Minecraft survival/minigames server available on all Minecraft platforms. 
 
+ - It is streamed on Smitty058's Youtube channel at least twice a week. Wednesday's at 7pm cst, and Saturdays at 2pm cst
+
  - For a video showing how to join the server on Bedrock or Java Edition, watch this video by clicking [here](https://www.youtube.com/watch?v=bDvo9XO-uAU&list=PL7ysdPk8eh0beRssA8OXts6qQqAMhS3Bi&index=29)
 
  - For further support join our community discord [SmittySpace](https://discord.gg/4tJzau6)
