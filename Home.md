@@ -10,14 +10,14 @@
 
  - Use the sidebar to select a world and see the available commands/features in the dimension!
 
-
-![ee](https://github.com/Smitty0588/SmittyCraft/blob/main/SPAWN%20copy.png)
-
 ## Server IP
 
 smittycraft.apexmc.co
 
 Bedrok Port: 19132
+
+
+![ee](https://github.com/Smitty0588/SmittyCraft/blob/main/SPAWN%20copy.png)
 
 
 
