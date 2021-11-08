@@ -20,7 +20,7 @@ SmittyCraft has an implemented economy system where players can buy, sell, and t
 4. Battlepass Rewards
 5. Other players paying you
 
-The are all economy commands in SmittyCraft. **(Player must be standing in survival world for some to work!)**
+**These are all economy commands in SmittyCraft. (Player must be standing in survival world for some to work!)**
 
 
 
