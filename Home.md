@@ -1,4 +1,4 @@
-### Welcome to the SmittyCraft Wiki!
+# Welcome to the SmittyCraft Wiki!
 
 ## SmittyCraft is a community Minecraft survival/minigames server available on all Minecraft platforms. 
 ## For a video showing how to join the server on Bedrock or Java Edition watch this video by clicking [here](https://www.youtube.com/watch?v=bDvo9XO-uAU&list=PL7ysdPk8eh0beRssA8OXts6qQqAMhS3Bi&index=29)
