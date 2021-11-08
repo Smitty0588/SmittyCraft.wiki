@@ -27,6 +27,9 @@ SmittyCraft has an implemented economy system where players can buy, sell, and t
 * **/bal**       (Shows player balance)
 * **/baltop**    (Shows list of top balances. /baltop 2 can be used to show the next page and so on)
 * **/sell hand** (sells all items in inventory of the block the person is holding. /sell hand # will sell a certain # of the block)
+* **/sell inventory** (sells all items in inventory. All tools and armor iron and above can not be sold to the server!)
+* **/worth** (shows the worth of the item in your hand)
+* **/pay** (shows the worth of the item in your hand)
 
 
 
