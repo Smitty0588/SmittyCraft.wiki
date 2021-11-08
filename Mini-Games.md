@@ -9,3 +9,6 @@
 # Turf Wars
 
 # Casino
+
+# Squid Games
+-Coming soon-
