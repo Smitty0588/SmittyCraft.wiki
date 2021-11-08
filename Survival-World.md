@@ -13,7 +13,7 @@ The SmittyCraft Survival World is one of the three dimensions. In this realm the
 
 # Economy
 
-* SmittyCraft has an implemented economy system where players can buy, sell, and trade items with the server and other players. Each player begins with $10, and money can be gained by:
+SmittyCraft has an implemented economy system where players can buy, sell, and trade items with the server and other players. Each player begins with $10, and money can be gained by:
 
 
 # PVP
