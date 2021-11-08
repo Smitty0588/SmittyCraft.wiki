@@ -25,7 +25,7 @@ SmittyCraft has an implemented economy system where players can buy, sell, and t
 **These are all economy commands in SmittyCraft. (Player must be standing in survival world for some to work!)**
 * **/bal**       (Shows player balance)
 * **/baltop**    (Shows list of top balances. /baltop 2 can be used to show the next page and so on)
-* **/sell hand** (
+* **/sell hand** (sells all items in inventory of the block the person is holding. /sell hand # will sell a certain # of the block)
 
 
 
