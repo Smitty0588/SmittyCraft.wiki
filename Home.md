@@ -7,6 +7,8 @@
 
  - For further support join our community discord [SmittySpace](https://discord.gg/4tJzau6)
 
+ - Use the sidebar to select a world and see the available commands/features in the dimension!
+
 
 
 
