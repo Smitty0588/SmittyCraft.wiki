@@ -1,1 +1,1 @@
-Welcome to the SmittyCraft wiki!
+Welcome to the **SmittyCraft** wiki!
