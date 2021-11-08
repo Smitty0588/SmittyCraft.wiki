@@ -1,1 +1,1 @@
-![](Screen Shot 2021-11-07 at 7.38.30 PM copy)
+![](https://ibb.co/QJnb14X)
