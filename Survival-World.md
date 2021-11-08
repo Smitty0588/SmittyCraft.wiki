@@ -1,5 +1,3 @@
-* Overview
-
 ![Survival](https://github.com/Smitty0588/SmittyCraft/blob/main/SURVIVAL.png)
 
 The SmittyCraft Survival World is one of the three dimensions. In this realm there are a few basic things to understand:
