@@ -32,6 +32,7 @@ SmittyCraft has an implemented economy system where players can buy, sell, and t
 * **/pay** (shows the worth of the item in your hand)
 
 ## The Market
+SmittyCraft has a market located at survival spawn. An easy way to transport to the market is by using the command **/warp market** or **/warp m**. At the market many different blocks and enchantments can be found. To purchase an item, click on the sign and you will be given the amount shown on the second line of the sign. A player can go $1000 in debt.
 
 
 ## Trade Signs
