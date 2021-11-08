@@ -1,1 +1,1 @@
-**SmittyCraft** is a community minecraft server ran and streamed to the on the yuoutube channel [Smitty058](https://www.youtube.com/channel/UCROhGqngm5nFsZXrO9yyYng)
+![](Screen Shot 2021-11-07 at 7.38.30 PM copy)
