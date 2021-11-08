@@ -15,6 +15,13 @@ The SmittyCraft Survival World is one of the three dimensions. In this realm the
 
 SmittyCraft has an implemented economy system where players can buy, sell, and trade items with the server and other players. Each player begins with $10, and money can be gained by:
 
+1. Selling items in inventory
+2. Killing mobs
+3. Winning Mini-Games
+4. Battlepass Rewards
+5. Other players paying you
+
+
 
 # PVP
 
