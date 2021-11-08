@@ -10,6 +10,8 @@ The SmittyCraft Survival World is one of the three dimensions. In this realm the
 4. There are hundreds of custom enchantments for all tools and armor (See Custom Enchantments)
 5. Every player can upgrade their skills abilities to get abilities (See Player Skills)
 6. There is an implemented clan system where each player can join/create their own clan with friends (See Clans)
+7. There is an in game battlepass complete with challenges and rewards (See battle pass)
+8. There are many custom items that can be crafted (See custom items)
 
 # Economy
 
@@ -30,4 +32,8 @@ SmittyCraft has an implemented economy system where players can buy, sell, and t
 
 # Custom Enchantments
 
+# Battlepass
+
 # Player Skills
+
+# Custom Items
