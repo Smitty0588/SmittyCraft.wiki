@@ -1,4 +1,4 @@
-![Survival](https://github.com/Smitty0588/SmittyCraft/blob/main/realSURVIVAL.png)
+![realS](https://github.com/Smitty0588/SmittyCraft/blob/main/realSURVIVAL.png)
 
 # Overview
 
