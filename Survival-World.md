@@ -1,6 +1,7 @@
 ![Survival](https://github.com/Smitty0588/SmittyCraft/blob/main/SURVIVAL.png)
 
-### The SmittyCraft Survival World is one of the three dimensions. In this realm there are a few basic things to understand:
+The SmittyCraft Survival World is one of the three dimensions. In this realm there are a few basic things to understand:
+
 1. Land where you build you base can be protected to prevent it from being griefed (See Land Protection)
 2. PVP can be manually turned on and off by each player (See PVP)
 3. There is an economy system and shop where items and enchantments can be sold and bought (See Economy)
