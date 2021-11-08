@@ -31,6 +31,10 @@ SmittyCraft has an implemented economy system where players can buy, sell, and t
 * **/worth** (shows the worth of the item in your hand)
 * **/pay** (shows the worth of the item in your hand)
 
+## The Market
+
+
+## Trade Signs
 
 
 # PVP
