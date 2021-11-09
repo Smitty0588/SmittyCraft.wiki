@@ -18,10 +18,6 @@ smittycraft.apexmc.co
 
 Bedrock Port: 19132
 
-# SERVER RULES
-
-
-
 ![ee](https://github.com/Smitty0588/SmittyCraft/blob/main/SPAWN%20copy.png)
 
 # **LATEST SERVER UPDATE VIDEOS**
