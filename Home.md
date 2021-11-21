@@ -27,7 +27,7 @@ https://www.youtube.com/watch?v=sAS-a8qHJ3Y
 
 # **Update Log**
 **11/20/2021**
-- Added 16 different vehicles. Vehicles can be bought at the market in the survival world. See VEHICLES
+- Added 16 different vehicles. Vehicles can be bought at the market in the survival world. See ([Vehicles](https://github.com/Smitty0588/SmittyCraft/wiki/1.-Survival-World#vehicles))
 - Combined inventories between the Anarchy and Survival worlds. 
 - Added the **/warp a** and **/warp anarchy** command to teleport players to the anarchy world from survival world.
 
