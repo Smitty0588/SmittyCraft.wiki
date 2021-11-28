@@ -5,4 +5,5 @@ In SmittyCraft there is an easily accessible Auction House GUI where players can
 ## Commands
 
 /ah - opens auction house gui
+
 /ah sell ($ amount) - amount of money youre selling the items your holding for
