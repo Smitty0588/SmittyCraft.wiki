@@ -26,6 +26,12 @@ https://www.youtube.com/watch?v=hjo73JjSObg
 https://www.youtube.com/watch?v=sAS-a8qHJ3Y
 
 # **Update Log**
+**11/28/2021**
+- Added Auction House
+- Added trade GUI
+- Removed Grindstone enchantment
+- Made trueminer enchantment mine a 1x3 horizontal area. Also made it so true miner only has 1 level
+
 **11/20/2021**
 - Added 16 different vehicles. Vehicles can be bought at the market in the survival world. See ([Vehicles](https://github.com/Smitty0588/SmittyCraft/wiki/1.-Survival-World#vehicles))
 - Combined inventories between the Anarchy and Survival worlds. 
